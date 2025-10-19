@@ -17,6 +17,7 @@ class RoomFactory extends Factory
     public function definition(): array
     {
         $roomNumber = 'Room '. fake()->unique()->numberBetween(100, 999);
+
         return [
             'name' => $roomNumber,
             'room_number' => $roomNumber,

@@ -15,7 +15,6 @@ return new class extends Migration
             $table->id();
             $table->foreignId('room_id');
             $table->foreignId('user_id');
-
             $table->decimal('price', 8, 2);
             $table->string('status')->default('pending');
             $table->timestamp('paid_at')->nullable();
